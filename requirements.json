@@ -1,0 +1,43 @@
+{
+  "project_name": "تطبيق تسويق إلكتروني مع نظام توصية منتجات",
+  "project_type": "ecommerce",
+  "color_palette": "orange-500 and yellow-300",
+  "modules": [
+    "products",
+    "orders",
+    "customers"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "product_list",
+    "order_history",
+    "customer_profile"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register",
+      "product_list"
+    ],
+    "user": [
+      "index",
+      "login",
+      "register",
+      "product_list",
+      "order_history",
+      "customer_profile"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "register",
+      "product_list",
+      "order_history",
+      "customer_profile",
+      "admin_dashboard"
+    ]
+  }
+}
